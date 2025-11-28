@@ -1,0 +1,133 @@
+/* Umumiy sozlamalar */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header va navigatsiya */
+header {
+  background-color: #292b2c;
+  color: #fff;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #4db8ff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #4db8ff;
+}
+
+/* Hero bo‘limi */
+.hero {
+  background: linear-gradient(135deg, #4db8ff, #292b2c);
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero-text h2 span {
+  color: #ffe14d;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background-color: #ffe14d;
+  color: #292b2c;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #fff;
+}
+
+/* Bo‘limlar */
+.section {
+  width: 80%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skills li {
+  background-color: #4db8ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+/* Loyihalar */
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 20px;
+}
+
+.card h3 {
+  color: #4db8ff;
+}
+
+/* Aloqa va footer */
+.contact a {
+  color: #4db8ff;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #292b2c;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+}
